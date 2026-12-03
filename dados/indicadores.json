@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T16:43:04.748Z",
+  "atualizadoEm": "2026-12-03T15:00:45.125Z",
   "indicadores": [
     {
       "id": "meta-selic",
@@ -51,19 +51,15 @@
       "unidade": "% ao ano",
       "prefixoValor": "",
       "valor": 13.649989315282562,
-      "referencia": "2026-12-01",
+      "referencia": "2026-12-02",
       "fonte": "BACEN · SGS 12",
       "variacao": null,
       "rotuloVariacao": "",
       "extra": {
         "rotulo": "acumulado em 12 meses",
-        "percentual": 0.14207549016215526
+        "percentual": 0.1420259171537157
       },
       "serie": [
-        {
-          "data": "2026-09-25",
-          "valor": 0.050788
-        },
         {
           "data": "2026-09-28",
           "valor": 0.050788
@@ -239,6 +235,10 @@
         {
           "data": "2026-12-01",
           "valor": 0.050788
+        },
+        {
+          "data": "2026-12-02",
+          "valor": 0.050788
         }
       ],
       "sobre": "Taxa que os bancos cobram entre si. É o que rende a maior parte dos CDBs e a poupança do seu banco, quase sempre colada na Selic."
@@ -362,7 +362,7 @@
       "nome": "Juro real",
       "unidade": "% nos últimos 12 meses",
       "prefixoValor": "",
-      "valor": 9.155441442942669,
+      "valor": 9.150703434232653,
       "referencia": "2026-10-01",
       "fonte": "cálculo do painel",
       "variacao": null,
@@ -402,7 +402,7 @@
       "unidade": "",
       "prefixoValor": "R$ ",
       "valor": 5.5912,
-      "referencia": "2026-12-01",
+      "referencia": "2026-12-02",
       "fonte": "BACEN · SGS 1",
       "variacao": 0.004058470710771145,
       "rotuloVariacao": "no dia",
