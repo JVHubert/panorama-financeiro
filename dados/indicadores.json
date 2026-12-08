@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T02:26:28.108Z",
+  "atualizadoEm": "2026-12-08T01:52:06.181Z",
   "indicadores": [
     {
       "id": "meta-selic",
@@ -51,19 +51,15 @@
       "unidade": "% ao ano",
       "prefixoValor": "",
       "valor": 13.649989315282562,
-      "referencia": "2026-12-03",
+      "referencia": "2026-12-04",
       "fonte": "BACEN · SGS 12",
       "variacao": null,
       "rotuloVariacao": "",
       "extra": {
         "rotulo": "acumulado em 12 meses",
-        "percentual": 0.14197634629704114
+        "percentual": 0.14192677759204253
       },
       "serie": [
-        {
-          "data": "2026-09-29",
-          "valor": 0.050788
-        },
         {
           "data": "2026-09-30",
           "valor": 0.050788
@@ -239,6 +235,10 @@
         {
           "data": "2026-12-03",
           "valor": 0.050788
+        },
+        {
+          "data": "2026-12-04",
+          "valor": 0.050788
         }
       ],
       "sobre": "Taxa que os bancos cobram entre si. É o que rende a maior parte dos CDBs e a poupança do seu banco, quase sempre colada na Selic."
@@ -362,7 +362,7 @@
       "nome": "Juro real",
       "unidade": "% nos últimos 12 meses",
       "prefixoValor": "",
-      "valor": 9.145965631180552,
+      "valor": 9.14122803377786,
       "referencia": "2026-10-01",
       "fonte": "cálculo do painel",
       "variacao": null,
@@ -401,17 +401,13 @@
       "nome": "Dólar",
       "unidade": "",
       "prefixoValor": "R$ ",
-      "valor": 5.6934,
-      "referencia": "2026-12-03",
+      "valor": 5.6706,
+      "referencia": "2026-12-04",
       "fonte": "BACEN · SGS 1",
-      "variacao": 0.015499866226701187,
+      "variacao": -0.004004636948044982,
       "rotuloVariacao": "no dia",
       "extra": null,
       "serie": [
-        {
-          "data": "2026-09-30",
-          "valor": 5.1809
-        },
         {
           "data": "2026-10-01",
           "valor": 5.2079
@@ -587,6 +583,10 @@
         {
           "data": "2026-12-04",
           "valor": 5.6934
+        },
+        {
+          "data": "2026-12-07",
+          "valor": 5.6706
         }
       ],
       "sobre": "Preço do dólar. Serve de termômetro de risco e é a base do custo de qualquer investimento lá fora."
