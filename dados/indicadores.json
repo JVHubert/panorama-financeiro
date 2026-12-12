@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T10:51:33.174Z",
+  "atualizadoEm": "2026-12-12T05:47:11.496Z",
   "indicadores": [
     {
       "id": "meta-selic",
@@ -51,19 +51,15 @@
       "unidade": "% ao ano",
       "prefixoValor": "",
       "valor": 13.649989315282562,
-      "referencia": "2026-12-09",
+      "referencia": "2026-12-10",
       "fonte": "BACEN · SGS 12",
       "variacao": null,
       "rotuloVariacao": "",
       "extra": {
         "rotulo": "acumulado em 12 meses",
-        "percentual": 0.1417780843861769
+        "percentual": 0.1417285242869497
       },
       "serie": [
-        {
-          "data": "2026-10-05",
-          "valor": 0.050788
-        },
         {
           "data": "2026-10-06",
           "valor": 0.050788
@@ -239,6 +235,10 @@
         {
           "data": "2026-12-09",
           "valor": 0.050788
+        },
+        {
+          "data": "2026-12-10",
+          "valor": 0.050788
         }
       ],
       "sobre": "Taxa que os bancos cobram entre si. É o que rende a maior parte dos CDBs e a poupança do seu banco, quase sempre colada na Selic."
@@ -248,20 +248,16 @@
       "nome": "IPCA em 12 meses",
       "unidade": "% acumulado",
       "prefixoValor": "",
-      "valor": 4.628360717970881,
-      "referencia": "2026-10-01",
+      "valor": 4.8163533804706615,
+      "referencia": "2026-11-01",
       "fonte": "BACEN · SGS 433",
       "variacao": null,
       "rotuloVariacao": "",
       "extra": {
         "rotulo": "no último mês",
-        "percentual": 0.0014000000000000002
+        "percentual": 0.0036
       },
       "serie": [
-        {
-          "data": "2024-11-01",
-          "valor": 0.39
-        },
         {
           "data": "2024-12-01",
           "valor": 0.52
@@ -353,6 +349,10 @@
         {
           "data": "2026-10-01",
           "valor": 0.14
+        },
+        {
+          "data": "2026-11-01",
+          "valor": 0.36
         }
       ],
       "sobre": "Inflação oficial do país. É o número que corrói o seu rendimento: ganhar menos que isso é perder poder de compra."
@@ -362,8 +362,8 @@
       "nome": "Juro real",
       "unidade": "% nos últimos 12 meses",
       "prefixoValor": "",
-      "valor": 9.127016475377703,
-      "referencia": "2026-10-01",
+      "valor": 8.926564172921903,
+      "referencia": "2026-11-01",
       "fonte": "cálculo do painel",
       "variacao": null,
       "rotuloVariacao": "",
@@ -392,6 +392,10 @@
         {
           "data": "2026-10-01",
           "valor": 9.190047254198097
+        },
+        {
+          "data": "2026-11-01",
+          "valor": 8.904356093988763
         }
       ],
       "sobre": "O CDI dos últimos 12 meses comparado com o IPCA do mesmo período. É esse número que importa para quem poupa."
@@ -401,17 +405,13 @@
       "nome": "Dólar",
       "unidade": "",
       "prefixoValor": "R$ ",
-      "valor": 5.7344,
-      "referencia": "2026-12-09",
+      "valor": 5.7407,
+      "referencia": "2026-12-10",
       "fonte": "BACEN · SGS 1",
-      "variacao": 0.008636307670659482,
+      "variacao": 0.0010986328125,
       "rotuloVariacao": "no dia",
       "extra": null,
       "serie": [
-        {
-          "data": "2026-10-06",
-          "valor": 4.9698
-        },
         {
           "data": "2026-10-07",
           "valor": 4.9935
@@ -587,6 +587,10 @@
         {
           "data": "2026-12-10",
           "valor": 5.7344
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 5.7407
         }
       ],
       "sobre": "Preço do dólar. Serve de termômetro de risco e é a base do custo de qualquer investimento lá fora."
