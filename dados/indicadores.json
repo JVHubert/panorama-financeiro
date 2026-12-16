@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T15:21:17.210Z",
+  "atualizadoEm": "2026-12-16T05:53:10.970Z",
   "indicadores": [
     {
       "id": "meta-selic",
@@ -405,17 +405,13 @@
       "nome": "Dólar",
       "unidade": "",
       "prefixoValor": "R$ ",
-      "valor": 5.7686,
+      "valor": 5.7868,
       "referencia": "2026-12-14",
       "fonte": "BACEN · SGS 1",
-      "variacao": 0.004860034490567378,
+      "variacao": 0.003155011614603298,
       "rotuloVariacao": "no dia",
       "extra": null,
       "serie": [
-        {
-          "data": "2026-10-08",
-          "valor": 5.0119
-        },
         {
           "data": "2026-10-09",
           "valor": 4.9892
@@ -591,6 +587,10 @@
         {
           "data": "2026-12-14",
           "valor": 5.7686
+        },
+        {
+          "data": "2026-12-15",
+          "valor": 5.7868
         }
       ],
       "sobre": "Preço do dólar. Serve de termômetro de risco e é a base do custo de qualquer investimento lá fora."
