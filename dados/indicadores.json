@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T19:46:41.439Z",
+  "atualizadoEm": "2027-01-01T01:51:29.436Z",
   "indicadores": [
     {
       "id": "meta-selic",
@@ -15,11 +15,7 @@
       "extra": null,
       "serie": [
         {
-          "data": "2025-06-01",
-          "valor": 14.75
-        },
-        {
-          "data": "2025-06-19",
+          "data": "2025-07-01",
           "valor": 15
         },
         {
@@ -369,10 +365,6 @@
       "rotuloVariacao": "",
       "extra": null,
       "serie": [
-        {
-          "data": "2026-05-01",
-          "valor": 9.576869167135648
-        },
         {
           "data": "2026-06-01",
           "valor": 9.688745973328118
